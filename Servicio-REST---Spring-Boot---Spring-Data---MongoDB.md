@@ -7,6 +7,3 @@ In this project use Spring Boot + Spring Data + RESTful + MongoDB.
 
 
 Regards,
-
-Edgar Berrocal
-eberrocalnicho@gmail.com
